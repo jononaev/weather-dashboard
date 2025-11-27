@@ -1,0 +1,20 @@
+.weatherContainer {
+  display: flex;
+  width: 500px;
+  height: 200px;
+  border-radius: 10px;
+  background-color: rgb(224, 211, 171);
+  align-items: center;
+  justify-content: space-evenly;
+}
+.MdWbSunny {
+  color: yellow;
+  width: 100px;
+  height: 100px;
+}
+.degree {
+  font-size: 50px;
+}
+.watherText {
+  font-size: 100px;
+}

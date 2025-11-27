@@ -1,0 +1,11 @@
+body {
+  display: flex;
+  justify-content: center;
+  background: rgb(145, 143, 233);
+  color: black;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}

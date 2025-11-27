@@ -1,0 +1,39 @@
+.timeContainer {
+  display: flex;
+  height: 200px;
+  border-radius: 10px;
+  background-color: rgb(194, 186, 163);
+}
+
+.week {
+  display: flex;
+  flex-direction: column;
+  margin: 15px;
+}
+
+.day {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.BsCloudSnow {
+  font-size: 20px;
+  color: rgb(89, 89, 223);
+}
+.MdWbSunnY {
+  font-size: 20px;
+
+  color: yellow;
+}
+.TiWeatherCloudy {
+  font-size: 20px;
+  color: white;
+}
+.WiDayCloudyWindy {
+  color: yellow;
+  font-size: 20px;
+}
+.weather-icon {
+  width: 60px;
+  height: 60px;
+}
